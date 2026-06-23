@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-debug-4:\\drawable_ic_notification.xml.flat",
+        "source": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-main-6:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/drawable_dot_inactive.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/drawable/dot_inactive.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/layout_activity_settings.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-debug-4:\\drawable_ic_app_icon.xml.flat",
+        "source": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-main-6:\\drawable\\ic_app_icon.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/drawable_bg_item_card.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/drawable/bg_item_card.xml"
+    },
+    {
+        "merged": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-debug-4:\\drawable_item_location.xml.flat",
+        "source": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-main-6:\\drawable\\item_location.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/drawable_item_location.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/drawable/item_location.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/drawable_bg_panel_top_rounded.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/drawable/bg_panel_top_rounded.xml"
+    },
+    {
+        "merged": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-debug-4:\\layout_activity_settings.xml.flat",
+        "source": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-main-6:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/drawable_bg_button_filled.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/drawable/bg_button_filled.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/drawable_bg_button_outline_coral.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/drawable/bg_button_outline_coral.xml"
+    },
+    {
+        "merged": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/drawable_bg_button_outline_neutral.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/drawable/bg_button_outline_neutral.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/drawable_dot_active.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/drawable/dot_active.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sudiptaroy.locationtracker.app-debug-4:/drawable_bg_input_field.xml.flat",
+        "source": "com.sudiptaroy.locationtracker.app-main-6:/drawable/bg_input_field.xml"
+    },
+    {
+        "merged": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-debug-4:\\layout_item_location.xml.flat",
+        "source": "H:\\Android_Work\\Java JDK\\daemon\\9.0.0\\com.sudiptaroy.locationtracker.app-main-6:\\layout\\item_location.xml"
+    }
+]

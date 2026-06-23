@@ -16,6 +16,8 @@ public interface LocationDao {
     @Query("SELECT * FROM location_records ORDER BY timestamp DESC")
     LiveData<List<LocationEntity>> getAllLocations();
 
-    @Query("SELECT COUNT(*) FROM location_records")
-    int getCount();
+    // Keeps the table from growing forever. Must only be called from a background
+    // thread (see AppDatabase.databaseWriteExecutor) - never from the main thread.
+    @Query("DELETE FROM location_records WHERE timestamp < :cutoffTimestamp")
+    void deleteOlderThan(long cutoffTimestamp);
 }

@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+color accent_coral
+color accent_teal
+color bg_dark
+color card_dark
+color divider_dark
+color surface_dark
+color text_primary
+color text_secondary
+drawable bg_button_filled
+drawable bg_button_outline_coral
+drawable bg_button_outline_neutral
+drawable bg_input_field
+drawable bg_item_card
+drawable bg_panel_top_rounded
+drawable dot_active
+drawable dot_inactive
+drawable ic_app_icon
+drawable ic_notification
+drawable item_location
+id btnSaveSettings
+id btnSettings
+id btnStart
+id btnStop
+id etInterval
+id recyclerView
+id statusDot
+id tvCoords
+id tvEmptyState
+id tvTime
+layout activity_main
+layout activity_settings
+layout item_location
+string app_name
+style Theme.LocationTracker

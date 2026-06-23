@@ -6,6 +6,8 @@ import android.view.ViewGroup;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
+import androidx.recyclerview.widget.DiffUtil;
+import androidx.recyclerview.widget.ListAdapter;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.sudiptaroy.locationtracker.R;
@@ -13,16 +15,32 @@ import com.sudiptaroy.locationtracker.db.LocationEntity;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
-import java.util.List;
 import java.util.Locale;
 
-public class LocationAdapter extends RecyclerView.Adapter<LocationAdapter.ViewHolder> {
+/**
+ * Uses ListAdapter + DiffUtil instead of a plain RecyclerView.Adapter with
+ * notifyDataSetChanged(), so the list only re-binds rows that actually changed
+ * instead of the entire table on every single fetch.
+ */
+public class LocationAdapter extends ListAdapter<LocationEntity, LocationAdapter.ViewHolder> {
 
-    private List<LocationEntity> items;
+    private static final DiffUtil.ItemCallback<LocationEntity> DIFF_CALLBACK =
+            new DiffUtil.ItemCallback<LocationEntity>() {
+                @Override
+                public boolean areItemsTheSame(@NonNull LocationEntity oldItem, @NonNull LocationEntity newItem) {
+                    return oldItem.id == newItem.id;
+                }
 
-    public void setItems(List<LocationEntity> items) {
-        this.items = items;
-        notifyDataSetChanged();
+                @Override
+                public boolean areContentsTheSame(@NonNull LocationEntity oldItem, @NonNull LocationEntity newItem) {
+                    return oldItem.latitude == newItem.latitude
+                            && oldItem.longitude == newItem.longitude
+                            && oldItem.timestamp == newItem.timestamp;
+                }
+            };
+
+    public LocationAdapter() {
+        super(DIFF_CALLBACK);
     }
 
     @NonNull
@@ -35,16 +53,11 @@ public class LocationAdapter extends RecyclerView.Adapter<LocationAdapter.ViewHo
 
     @Override
     public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
-        LocationEntity item = items.get(position);
+        LocationEntity item = getItem(position);
         String time = new SimpleDateFormat("dd MMM yyyy, hh:mm:ss a", Locale.getDefault())
                 .format(new Date(item.timestamp));
         holder.coords.setText(String.format(Locale.US, "%.5f, %.5f", item.latitude, item.longitude));
         holder.time.setText(time);
-    }
-
-    @Override
-    public int getItemCount() {
-        return items == null ? 0 : items.size();
     }
 
     static class ViewHolder extends RecyclerView.ViewHolder {

@@ -1,0 +1,41 @@
+com.sudiptaroy.locationtracker.app-pngs-0 H:\Android_Work\AndroidProjects\LocationTrackerApp\app\build\generated\res\pngs\debug
+com.sudiptaroy.locationtracker.app-resValues-1 H:\Android_Work\AndroidProjects\LocationTrackerApp\app\build\generated\res\resValues\debug
+com.sudiptaroy.locationtracker.app-packageDebugResources-2 H:\Android_Work\AndroidProjects\LocationTrackerApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.sudiptaroy.locationtracker.app-packageDebugResources-3 H:\Android_Work\AndroidProjects\LocationTrackerApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.sudiptaroy.locationtracker.app-debug-4 H:\Android_Work\AndroidProjects\LocationTrackerApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.sudiptaroy.locationtracker.app-debug-5 H:\Android_Work\AndroidProjects\LocationTrackerApp\app\src\debug\res
+com.sudiptaroy.locationtracker.app-main-6 H:\Android_Work\AndroidProjects\LocationTrackerApp\app\src\main\res
+com.sudiptaroy.locationtracker.app-lifecycle-viewmodel-release-7 H:\Android_Work\Java JDK\caches\9.0.0\transforms\08dc6882899d3739a6f3077c350e0896\transformed\lifecycle-viewmodel-release\res
+com.sudiptaroy.locationtracker.app-emoji2-1.3.0-8 H:\Android_Work\Java JDK\caches\9.0.0\transforms\09757afd03a9515991d68af658729ad7\transformed\emoji2-1.3.0\res
+com.sudiptaroy.locationtracker.app-material-1.12.0-9 H:\Android_Work\Java JDK\caches\9.0.0\transforms\2cb74be9644618536cd454063da295dc\transformed\material-1.12.0\res
+com.sudiptaroy.locationtracker.app-fragment-1.5.4-10 H:\Android_Work\Java JDK\caches\9.0.0\transforms\2d818f90a07266e8a0773e2e100add28\transformed\fragment-1.5.4\res
+com.sudiptaroy.locationtracker.app-play-services-base-18.5.0-11 H:\Android_Work\Java JDK\caches\9.0.0\transforms\2f5ed9f6931cd74e8b34d62f05e5de9f\transformed\play-services-base-18.5.0\res
+com.sudiptaroy.locationtracker.app-profileinstaller-1.3.1-12 H:\Android_Work\Java JDK\caches\9.0.0\transforms\372fea22f56deac7d9a46e2e96edff31\transformed\profileinstaller-1.3.1\res
+com.sudiptaroy.locationtracker.app-recyclerview-1.3.2-13 H:\Android_Work\Java JDK\caches\9.0.0\transforms\3ddc0a1985b661d1eb73d6b0fca3b1b3\transformed\recyclerview-1.3.2\res
+com.sudiptaroy.locationtracker.app-annotation-experimental-1.4.0-14 H:\Android_Work\Java JDK\caches\9.0.0\transforms\40c00bd84ee5a2b4548c227c4be3422f\transformed\annotation-experimental-1.4.0\res
+com.sudiptaroy.locationtracker.app-cardview-1.0.0-15 H:\Android_Work\Java JDK\caches\9.0.0\transforms\40eb0426158d7e770cfd5221087d10b9\transformed\cardview-1.0.0\res
+com.sudiptaroy.locationtracker.app-viewpager2-1.1.0-beta02-16 H:\Android_Work\Java JDK\caches\9.0.0\transforms\5aa98c94f4526585a5dcbe7cf159f331\transformed\viewpager2-1.1.0-beta02\res
+com.sudiptaroy.locationtracker.app-room-runtime-2.6.1-17 H:\Android_Work\Java JDK\caches\9.0.0\transforms\7c45ef75df42a069446905a9a8e6f19f\transformed\room-runtime-2.6.1\res
+com.sudiptaroy.locationtracker.app-constraintlayout-2.0.1-18 H:\Android_Work\Java JDK\caches\9.0.0\transforms\7ec060f3d5ed6cae8c32456f01719026\transformed\constraintlayout-2.0.1\res
+com.sudiptaroy.locationtracker.app-lifecycle-livedata-core-2.8.4-19 H:\Android_Work\Java JDK\caches\9.0.0\transforms\804a65e30d3ed9d1222daacc446cc0e8\transformed\lifecycle-livedata-core-2.8.4\res
+com.sudiptaroy.locationtracker.app-customview-poolingcontainer-1.0.0-20 H:\Android_Work\Java JDK\caches\9.0.0\transforms\88ceac3a66669265e6ed1ab270aa7d1e\transformed\customview-poolingcontainer-1.0.0\res
+com.sudiptaroy.locationtracker.app-coordinatorlayout-1.1.0-21 H:\Android_Work\Java JDK\caches\9.0.0\transforms\8ba0462c7a31b8bde9947ec26f8164e3\transformed\coordinatorlayout-1.1.0\res
+com.sudiptaroy.locationtracker.app-savedstate-1.2.1-22 H:\Android_Work\Java JDK\caches\9.0.0\transforms\91e0b1035d5ce36f20ba21ada96b46e9\transformed\savedstate-1.2.1\res
+com.sudiptaroy.locationtracker.app-activity-1.8.0-23 H:\Android_Work\Java JDK\caches\9.0.0\transforms\93f7076ca1c108ae6aa11c38d4f73d7d\transformed\activity-1.8.0\res
+com.sudiptaroy.locationtracker.app-lifecycle-livedata-2.8.4-24 H:\Android_Work\Java JDK\caches\9.0.0\transforms\97ad9fdb6acc17cae979a933e27a4805\transformed\lifecycle-livedata-2.8.4\res
+com.sudiptaroy.locationtracker.app-lifecycle-viewmodel-savedstate-2.8.4-25 H:\Android_Work\Java JDK\caches\9.0.0\transforms\9b9a12b0ea989784d476592203280e91\transformed\lifecycle-viewmodel-savedstate-2.8.4\res
+com.sudiptaroy.locationtracker.app-sqlite-2.4.0-26 H:\Android_Work\Java JDK\caches\9.0.0\transforms\a483ddb620183db426a1d49ad26b7c10\transformed\sqlite-2.4.0\res
+com.sudiptaroy.locationtracker.app-appcompat-resources-1.7.0-27 H:\Android_Work\Java JDK\caches\9.0.0\transforms\a669f508d47c413e8cb55c84091538ba\transformed\appcompat-resources-1.7.0\res
+com.sudiptaroy.locationtracker.app-drawerlayout-1.1.1-28 H:\Android_Work\Java JDK\caches\9.0.0\transforms\a861b1a695e5ef0f4fbfc44a582aeafc\transformed\drawerlayout-1.1.1\res
+com.sudiptaroy.locationtracker.app-lifecycle-livedata-core-ktx-2.8.4-29 H:\Android_Work\Java JDK\caches\9.0.0\transforms\ac65049b07d242f2eb170289438da2cd\transformed\lifecycle-livedata-core-ktx-2.8.4\res
+com.sudiptaroy.locationtracker.app-transition-1.5.0-30 H:\Android_Work\Java JDK\caches\9.0.0\transforms\b2b91e81af601bd871909859a0c4389a\transformed\transition-1.5.0\res
+com.sudiptaroy.locationtracker.app-play-services-basement-18.4.0-31 H:\Android_Work\Java JDK\caches\9.0.0\transforms\b34f74094a1ec1d93b624048c680da8d\transformed\play-services-basement-18.4.0\res
+com.sudiptaroy.locationtracker.app-core-runtime-2.2.0-32 H:\Android_Work\Java JDK\caches\9.0.0\transforms\b6295b582445ac4f62f0de8ed5bd26d2\transformed\core-runtime-2.2.0\res
+com.sudiptaroy.locationtracker.app-lifecycle-runtime-release-33 H:\Android_Work\Java JDK\caches\9.0.0\transforms\ba97fc2f813bf2d2a1b6d77d1d02afc8\transformed\lifecycle-runtime-release\res
+com.sudiptaroy.locationtracker.app-emoji2-views-helper-1.3.0-34 H:\Android_Work\Java JDK\caches\9.0.0\transforms\bfc25928ba38c4ab822aed05382de1aa\transformed\emoji2-views-helper-1.3.0\res
+com.sudiptaroy.locationtracker.app-core-1.13.0-35 H:\Android_Work\Java JDK\caches\9.0.0\transforms\cf4599000d328ada1c6fed2a7dae7ffa\transformed\core-1.13.0\res
+com.sudiptaroy.locationtracker.app-core-ktx-1.13.0-36 H:\Android_Work\Java JDK\caches\9.0.0\transforms\d055549bc55dfcee500c7f04b09e9bda\transformed\core-ktx-1.13.0\res
+com.sudiptaroy.locationtracker.app-appcompat-1.7.0-37 H:\Android_Work\Java JDK\caches\9.0.0\transforms\e2d907eab54015c18d058122323dbbfa\transformed\appcompat-1.7.0\res
+com.sudiptaroy.locationtracker.app-startup-runtime-1.1.1-38 H:\Android_Work\Java JDK\caches\9.0.0\transforms\e665c107cdef00b9666e55b2a6813c9f\transformed\startup-runtime-1.1.1\res
+com.sudiptaroy.locationtracker.app-sqlite-framework-2.4.0-39 H:\Android_Work\Java JDK\caches\9.0.0\transforms\ec564823708b6b640365d8a9e357218d\transformed\sqlite-framework-2.4.0\res
+com.sudiptaroy.locationtracker.app-lifecycle-process-2.8.4-40 H:\Android_Work\Java JDK\caches\9.0.0\transforms\ecabe92046e014886c8fc6739639ec60\transformed\lifecycle-process-2.8.4\res

@@ -36,9 +36,15 @@ public class SettingsActivity extends AppCompatActivity {
                 return;
             }
 
-            if (minutes < 1) {
-                Toast.makeText(this, "Interval must be at least 1 minute", Toast.LENGTH_SHORT).show();
+            if (minutes < PrefsHelper.MIN_INTERVAL_MINUTES || minutes > PrefsHelper.MAX_INTERVAL_MINUTES) {
+                Toast.makeText(this, "Interval must be between " + PrefsHelper.MIN_INTERVAL_MINUTES +
+                        " and " + PrefsHelper.MAX_INTERVAL_MINUTES + " minutes", Toast.LENGTH_LONG).show();
                 return;
+            }
+
+            if (minutes < 2) {
+                Toast.makeText(this, "Heads up: intervals under 2 minutes will noticeably drain the battery",
+                        Toast.LENGTH_LONG).show();
             }
 
             // Writing this triggers the OnSharedPreferenceChangeListener inside
