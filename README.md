@@ -1,6 +1,4 @@
-Let me write a complete README that reflects the app as it stands now — including the redesigned UI, which the current one doesn't mention yet.Committed to the repo. Here's the README content — copy this straight into `README.md`:
 
-```markdown
 # Location Tracker
 
 An Android app that tracks the device's location in the background using a
