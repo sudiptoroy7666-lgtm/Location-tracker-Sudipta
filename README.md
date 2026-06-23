@@ -137,19 +137,3 @@ lets tracking survive the app being minimized or swiped from recents.
 - The brief coverage gap immediately after a process death + `START_STICKY`
   restart, while GPS re-acquires a fix from cold.
 
-## Design choices, by intent
-
-This was built to clearly demonstrate the four required pieces (foreground
-service, configurable interval, Toast feedback, Room storage) without extra
-architectural layers — no MVVM, no Hilt, no Repository abstraction. Happy to
-discuss extending it (a Repository layer, WorkManager as a battery-friendlier
-fallback, unit tests for the DAO, etc.) in the interview.
-
-## APK
-
-Not included in this repo. Generate it locally in Android Studio:
-**Build → Build Bundle(s) / APK(s) → Build APK(s)** — output lands in
-`app/build/outputs/apk/debug/`.
-```
-
-This is now also committed into the actual project repo on disk (11 commits total), so it's already in sync if you want the zip again later.
